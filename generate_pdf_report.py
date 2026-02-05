@@ -91,10 +91,15 @@ def generate_report():
     pdf.cell(0, 10, 'Course: Advanced Machine Learning', 0, 1, 'C')
     pdf.cell(0, 10, 'Date: February 2026', 0, 1, 'C')
     pdf.cell(0, 10, 'Total Points: 80', 0, 1, 'C')
-    pdf.ln(30)
+    pdf.ln(20)
     pdf.set_font('Arial', 'B', 12)
     pdf.cell(0, 10, 'Comparing ResNet50 vs MobileNetV2', 0, 1, 'C')
     pdf.cell(0, 10, 'on Medical Chest X-Ray Classification', 0, 1, 'C')
+    pdf.ln(10)
+    pdf.set_font('Arial', '', 10)
+    pdf.set_text_color(0, 0, 255)
+    pdf.cell(0, 8, 'Source Code: https://github.com/JaboDabo/X-ray-Lung-desease-recognition', 0, 1, 'C')
+    pdf.set_text_color(0, 0, 0)
 
     # Executive Summary
     pdf.add_page()
